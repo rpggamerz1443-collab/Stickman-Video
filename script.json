@@ -1,0 +1,49 @@
+{
+  "title": "Why farmers plant in rows",
+  "voice": "en-US-GuyNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "say": "Ever notice how every farm is planted in perfectly straight rows? There's an engineering reason.",
+      "caption": "Why do farms plant in *rows*?",
+      "pose": "shrug",
+      "props": ["question"]
+    },
+    {
+      "say": "Scatter seeds randomly and the plants fight over sunlight, water, and nutrients.",
+      "caption": "Random seeds = *competition*",
+      "pose": "think",
+      "props": ["sun", "plants"]
+    },
+    {
+      "say": "Rows give every plant equal space, so each one gets its fair share.",
+      "caption": "Equal space, equal *share*",
+      "pose": "point",
+      "props": ["plants"]
+    },
+    {
+      "say": "Rows also leave lanes, so tractors and machines can pass without crushing the crop.",
+      "caption": "Machines need *lanes*",
+      "pose": "walk",
+      "props": ["plants"]
+    },
+    {
+      "say": "Weeding, spraying, and harvesting get faster, because everything is predictable.",
+      "caption": "Predictable = *faster work*",
+      "pose": "think",
+      "props": ["bulb"]
+    },
+    {
+      "say": "Straight rows mean better yield and lower cost. Simple geometry, big results.",
+      "caption": "Simple geometry. Big *yield*.",
+      "pose": "cheer",
+      "props": ["sun", "plants"]
+    },
+    {
+      "say": "Next time, I'll explain why some farmers plant in circles. Follow so you don't miss it.",
+      "caption": "Next: why *circles*?",
+      "pose": "wave",
+      "props": ["question"]
+    }
+  ]
+}
